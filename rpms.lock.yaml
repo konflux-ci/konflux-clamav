@@ -165,41 +165,41 @@ arches:
     name: shadow-utils-subid
     evr: 2:4.9-17.el9
     sourcerpm: shadow-utils-4.9-17.el9.src.rpm
-  - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/aarch64/Packages/c/clamav-1.4.6-1.el9.aarch64.rpm
+  - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/aarch64/Packages/c/clamav-1.4.7-1.el9.aarch64.rpm
     repoid: epel
-    size: 3681046
-    checksum: sha256:3f5633d2f86f64d6418b3ab99b83828317796e3f80d5188b9e969fde2caa2dc0
+    size: 3536849
+    checksum: sha256:406ec1e059dc606a204bc1225053517b6a920d327b7d41f16f9b71ef03b32f00
     name: clamav
-    evr: 1.4.6-1.el9
-    sourcerpm: clamav-1.4.6-1.el9.src.rpm
-  - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/aarch64/Packages/c/clamav-filesystem-1.4.6-1.el9.noarch.rpm
+    evr: 1.4.7-1.el9
+    sourcerpm: clamav-1.4.7-1.el9.src.rpm
+  - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/aarch64/Packages/c/clamav-filesystem-1.4.7-1.el9.noarch.rpm
     repoid: epel
-    size: 18617
-    checksum: sha256:8d4bc96248b7956f2370b167aacd80031231b86bddf428930f3256f9771739cb
+    size: 18421
+    checksum: sha256:f7969abd0cb785b9385c62aff9d49b886ffac8969198d9c3396e63ca7172b1ac
     name: clamav-filesystem
-    evr: 1.4.6-1.el9
-    sourcerpm: clamav-1.4.6-1.el9.src.rpm
-  - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/aarch64/Packages/c/clamav-freshclam-1.4.6-1.el9.aarch64.rpm
+    evr: 1.4.7-1.el9
+    sourcerpm: clamav-1.4.7-1.el9.src.rpm
+  - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/aarch64/Packages/c/clamav-freshclam-1.4.7-1.el9.aarch64.rpm
     repoid: epel
-    size: 2933322
-    checksum: sha256:3ffed80337bd3a9ae949f1fc865f425f6003ef8a09e9637cd050a526e0eccc78
+    size: 2854096
+    checksum: sha256:97194458ed55500282ad97aa3a6c9c5fca32ac6c5d3d07cb495997fe51c05e41
     name: clamav-freshclam
-    evr: 1.4.6-1.el9
-    sourcerpm: clamav-1.4.6-1.el9.src.rpm
-  - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/aarch64/Packages/c/clamav-lib-1.4.6-1.el9.aarch64.rpm
+    evr: 1.4.7-1.el9
+    sourcerpm: clamav-1.4.7-1.el9.src.rpm
+  - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/aarch64/Packages/c/clamav-lib-1.4.7-1.el9.aarch64.rpm
     repoid: epel
-    size: 3615795
-    checksum: sha256:7251ca11edbc2d4516c3b6ffd825c046a3067d672d2925f86526366f4cb1a640
+    size: 3533788
+    checksum: sha256:5ef17bab8dee5067a73aaa0e1a4233f0ad0644e95d68ec45814c969cb6b951f6
     name: clamav-lib
-    evr: 1.4.6-1.el9
-    sourcerpm: clamav-1.4.6-1.el9.src.rpm
-  - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/aarch64/Packages/c/clamd-1.4.6-1.el9.aarch64.rpm
+    evr: 1.4.7-1.el9
+    sourcerpm: clamav-1.4.7-1.el9.src.rpm
+  - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/aarch64/Packages/c/clamd-1.4.7-1.el9.aarch64.rpm
     repoid: epel
-    size: 95824
-    checksum: sha256:16afa3cad2dde2616d4ec9b1e37ed31afbbf495cd38dd1280ceae44abf16953e
+    size: 95685
+    checksum: sha256:1988fecfb39acee0c8a09af75880459310aaa8e17dfaccefa1edeb4fbab5440b
     name: clamd
-    evr: 1.4.6-1.el9
-    sourcerpm: clamav-1.4.6-1.el9.src.rpm
+    evr: 1.4.7-1.el9
+    sourcerpm: clamav-1.4.7-1.el9.src.rpm
   - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/aarch64/Packages/i/iptables-legacy-1.8.10-11.1.el9.aarch64.rpm
     repoid: epel
     size: 49344
@@ -386,41 +386,41 @@ arches:
     name: shadow-utils-subid
     evr: 2:4.9-17.el9
     sourcerpm: shadow-utils-4.9-17.el9.src.rpm
-  - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/x86_64/Packages/c/clamav-1.4.6-1.el9.x86_64.rpm
+  - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/x86_64/Packages/c/clamav-1.4.7-1.el9.x86_64.rpm
     repoid: epel
-    size: 6823055
-    checksum: sha256:d9ef528e5954a9b2a116118bccb9463866c0a4ab3c4d2681dc06908c276e1795
+    size: 6593521
+    checksum: sha256:c669f0119be691a51500d3cf670e9e8c0d1db99c623afe2bacfecbdf7e44de20
     name: clamav
-    evr: 1.4.6-1.el9
-    sourcerpm: clamav-1.4.6-1.el9.src.rpm
-  - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/x86_64/Packages/c/clamav-filesystem-1.4.6-1.el9.noarch.rpm
+    evr: 1.4.7-1.el9
+    sourcerpm: clamav-1.4.7-1.el9.src.rpm
+  - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/x86_64/Packages/c/clamav-filesystem-1.4.7-1.el9.noarch.rpm
     repoid: epel
-    size: 18617
-    checksum: sha256:8d4bc96248b7956f2370b167aacd80031231b86bddf428930f3256f9771739cb
+    size: 18421
+    checksum: sha256:f7969abd0cb785b9385c62aff9d49b886ffac8969198d9c3396e63ca7172b1ac
     name: clamav-filesystem
-    evr: 1.4.6-1.el9
-    sourcerpm: clamav-1.4.6-1.el9.src.rpm
-  - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/x86_64/Packages/c/clamav-freshclam-1.4.6-1.el9.x86_64.rpm
+    evr: 1.4.7-1.el9
+    sourcerpm: clamav-1.4.7-1.el9.src.rpm
+  - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/x86_64/Packages/c/clamav-freshclam-1.4.7-1.el9.x86_64.rpm
     repoid: epel
-    size: 3346868
-    checksum: sha256:c2ea5e80b7e571f3c67fa37be5a91d47577e866cdcab077bb282fbc724d04dac
+    size: 3233649
+    checksum: sha256:f8f2bc22facf45581a3f0ae1b53983da3c1584171b54fe86d990368908ac9352
     name: clamav-freshclam
-    evr: 1.4.6-1.el9
-    sourcerpm: clamav-1.4.6-1.el9.src.rpm
-  - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/x86_64/Packages/c/clamav-lib-1.4.6-1.el9.x86_64.rpm
+    evr: 1.4.7-1.el9
+    sourcerpm: clamav-1.4.7-1.el9.src.rpm
+  - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/x86_64/Packages/c/clamav-lib-1.4.7-1.el9.x86_64.rpm
     repoid: epel
-    size: 4038569
-    checksum: sha256:8b9e476907952ea41c5f52f9782fec8b3968f388aab5d9b7c5ddc119f4e5ffa0
+    size: 3927530
+    checksum: sha256:8a9de1e2554cf593fee23db2c4f630abc56a6f55bc76ab031ccc304fe0dc84fd
     name: clamav-lib
-    evr: 1.4.6-1.el9
-    sourcerpm: clamav-1.4.6-1.el9.src.rpm
-  - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/x86_64/Packages/c/clamd-1.4.6-1.el9.x86_64.rpm
+    evr: 1.4.7-1.el9
+    sourcerpm: clamav-1.4.7-1.el9.src.rpm
+  - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/x86_64/Packages/c/clamd-1.4.7-1.el9.x86_64.rpm
     repoid: epel
-    size: 97237
-    checksum: sha256:ae7a582b6be510187d9d9f8b95800fa4fa1995e6fab37d13be324a6a47332e38
+    size: 97063
+    checksum: sha256:2c742d3d2ae91cd48a6b5d278b08e7495105d04ee89f945311c5b2ad3084d173
     name: clamd
-    evr: 1.4.6-1.el9
-    sourcerpm: clamav-1.4.6-1.el9.src.rpm
+    evr: 1.4.7-1.el9
+    sourcerpm: clamav-1.4.7-1.el9.src.rpm
   - url: https://d2lzkl7pfhq30w.cloudfront.net/pub/epel/9/Everything/x86_64/Packages/i/iptables-legacy-1.8.10-11.1.el9.x86_64.rpm
     repoid: epel
     size: 51273
