@@ -1,5 +1,5 @@
 FROM quay.io/konflux-ci/konflux-test:v1.5.14@sha256:1acef23484d59fcbfc5efd943c696fdf19cbc6232e534a12d63edfe37016fd89 as konflux-test
-FROM registry.access.redhat.com/ubi9/ubi:9.9-1797238858
+FROM registry.access.redhat.com/ubi9/ubi:9.9-1797314815
 
 ENV POLICY_PATH="/project"
 
